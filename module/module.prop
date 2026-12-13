@@ -1,0 +1,6 @@
+id=perapp_spoof_zygisk
+name=PerApp Spoof (Zygisk)
+version=v1.0
+versionCode=1
+author=antaru
+description=Spoof model device dan CPU/GPU per aplikasi, termasuk jalur native. Konfigurasi: /data/adb/perapp_spoof
