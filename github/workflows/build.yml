@@ -1,0 +1,16 @@
+name: Build Zygisk module
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build semua ABI dan paketkan
+        run: ANDROID_NDK_HOME="$ANDROID_NDK_LATEST_HOME" ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PerAppSpoof-Zygisk
+          path: build/PerAppSpoof-Zygisk.zip
